@@ -39,7 +39,7 @@ or in `dub.json`:
 
 ```json
 "dependencies": {
-    "standardwebhooks": "~>0.1"
+    "standardwebhooks": "~>0.3"
 }
 ```
 
